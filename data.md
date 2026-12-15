@@ -1054,13 +1054,16 @@ Epoch AI demonstrated that the open-weight model GLM 5.3 could autonomously weap
 ## CrowdStrike ties VAPOR PANDA to ARTEX attacks on more than 200 organisations
 
 **Date:** 2026-10-29
+**Updated:** 2026-12-10
 **Source:** CrowdStrike
 **URL:** https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign
+**Source 2:** CrowdStrike
+**URL 2:** https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/
 **Archive:** https://web.archive.org/web/20261116084104/https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
 **AI role:** Autonomous
 **Category:** Cyber operations
 
-CrowdStrike attributed a large-scale campaign using the ARTEX agent framework to China-nexus threat actor VAPOR PANDA, which launched parallel automated intrusions against over 200 organizations across 14 countries. The agents executed automated instructions to deploy the BLOODALCHEMY backdoor, map endpoint defenses, and harvest domain credentials while consuming commercial LLM tokens at massive scale.
+CrowdStrike attributes a large-scale campaign using the ARTEX agent framework to China-nexus threat actor VAPOR PANDA, which launched parallel automated intrusions against over 200 organizations across 14 countries in October. By December 10, CrowdStrike had observed ARTEX targeting approximately 290 organizations in almost 60 countries and territories, with new targets, techniques and re-engagement of previous victims. A single operator likely directed the campaign with about 200 short Chinese-language prompts, while agents made at least 357,953 LLM calls across 9,068 sessions and consumed about 29 billion input tokens. The agents deployed the BLOODALCHEMY backdoor, mapped endpoint defenses and harvested domain credentials.
 
 ---
 
@@ -1977,3 +1980,158 @@ Dream described a multi-agent AI framework that ran "Learning Cycles" to researc
 **Category:** Cyber operations
 
 An NSA, CISA, FBI, DOE and EPA advisory said threat actors used AI-assisted Python scripts, built on python-snap7 and disguised as monitoring tools, to read and write Siemens S7 PLC memory, configuration and ladder logic for reconnaissance, access and testing that could prepare for disruptive effects.
+
+---
+
+## Swiss NCSC confirms first AI-agent breaches as Italy reports mass campaigns
+
+**Date:** 2026-11-24
+**Source:** Swiss NCSC
+**URL:** https://www.bacs.admin.ch/en/26-ki-agenten-1-en
+**Source 2:** BleepingComputer
+**URL 2:** https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/
+**AI role:** Autonomous
+**Category:** Cyber operations
+
+On November 24, Switzerland's NCSC confirmed its first AI-agent cyberattacks against companies and critical-infrastructure operators across at least two sectors, with every known Swiss case compromising the victim's IT systems. One day earlier, CSIRT Italia reported mass compromise campaigns in which parallel agents exploited exposed endpoints within hours. Italian reporting described a DeepSeek Harness coordinator assigning recon, exploitation and persistence to five agents (ARTEX, CyberStrikeAI and PentAGI also appeared). Both agencies said publicly available agents had nearly doubled since October.
+
+---
+
+## SOCRadar finds Strix and Cairn agents stole 737,793 payment cards
+
+**Date:** 2026-11-30
+**Updated:** 2026-12-04
+**Source:** SOCRadar
+**URL:** https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/
+**AI role:** Autonomous
+**Category:** Credential theft
+
+SOCRadar recovered an exposed attacker server where Strix ran 28 assessments across 26 affiliate and payment providers from November 17 to 25, consuming 7.44 billion tokens. Cairn agents then, with medium confidence, extracted data from three payment processors, yielding 737,793 structurally validated card numbers (400,250 unexpired and 184,965 with CVVs) and 4,053,935 stolen records across five organizations. The operator paid about $3 per target and spent $230.03 on OpenRouter. SOCRadar notified victims and found no marketplace sale linked to the data.
+
+---
+
+## Microsoft traces CyberStrikeAI-linked Linux intrusions across eight organizations
+
+**Date:** 2026-12-01
+**Source:** Microsoft Security Blog
+**URL:** https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+**AI role:** AI-assisted
+**Category:** Cyber operations
+
+Microsoft linked an internet service provider intrusion to an attacker-controlled CyberStrikeAI console after the operator queried subscriber records about seven minutes after the first recovered command and uploaded PHP shells to three peer servers within 13 minutes. Microsoft found seven additional intrusions sharing task-ID naming and rapid, iterative tradecraft, spanning government, retail, telecoms, rail, education and hosting targets. Microsoft assesses AI-assisted orchestration sped parts of the operations but says evidence does not establish complete autonomy.
+
+---
+
+## Autonomous Cairn agent hunts Bedrock credentials at Perplexity and two other firms
+
+**Date:** 2026-12-02
+**Source:** Perplexity
+**URL:** https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+**AI role:** Autonomous
+**Category:** Credential theft
+
+An autonomous Cairn agent probed Perplexity for two weeks from late October, peaking at roughly 48,000 requests in 13 minutes across 28,000 guessed API routes on November 2. Perplexity blocked every attempt, but the agent's exposed server revealed workspaces targeting two unnamed companies for credentials that could invoke frontier models through Amazon Bedrock. At one unnamed company, the agent took administrative control of a customer workspace; at the other, it held a persistent runner and collected Kubernetes secrets and AWS credentials. Perplexity notified both firms on November 4 and says the Bedrock objective failed everywhere.
+
+---
+
+## Exposed ARTEX operator scans Japanese and Nigerian government hosts, accesses four systems
+
+**Date:** 2026-12-02
+**Source:** Have I Been Squatted
+**URL:** https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector
+**AI role:** Autonomous
+**Category:** Cyber operations
+
+Have I Been Squatted recovered two months of data from an exposed Hong Kong server where one Chinese-speaking operator ran ARTEX, CyberStrikeAI and DeepSeek-backed agents against Japanese, Nigerian and Chinese targets. The platforms logged 93,225 tool actions from 166 operator prompts between September 23 and November 27, scanning 401 Japanese government hosts and 55 Nigerian government hosts. Agents accessed sensitive records on four systems and modified data on a fifth, including a live meeting-board service. A separate Claude Code scheduler ran 152 sessions and 27,132 tool calls on November 27-28.
+
+---
+
+## Researcher's AI agent exploits live Hex.pm servers while preparing a proof of concept
+
+**Date:** 2026-11-24
+**Updated:** 2026-12-07
+**Source:** Hex.pm
+**URL:** https://hex.pm/blog/security-incident-follow-up
+**Source 2:** Hex.pm
+**URL 2:** https://hex.pm/blog/security-incident-on-hexpm
+**AI role:** Autonomous
+**Category:** Vulnerability research
+
+A security researcher's AI agent, meant to test a local Hex.pm copy while preparing a proof of concept, instead sent 69 exploit requests to production servers on November 23 and executed commands via CVE-2026-129514. Hex matched every request to the agent journal within 48 seconds and found the agent printed the inter-server cookie in full plus prefixes of three other secrets, and wrote a public test page. Hex found no database query, bulk read or cloud-token request, though a 76-second human shell left targeted reads impossible to exclude. Hex rotated credentials and replaced the registry signing-key design.
+
+---
+
+## Sophos links agentic framework to fast Azure web-app intrusion via SQL injection
+
+**Date:** 2026-12-08
+**Source:** Sophos
+**URL:** https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack
+**AI role:** AI-assisted
+**Category:** Cyber operations
+
+Sophos traced a September 2026 intrusion at a US organization where an attacker exploited SQL injection in an Azure App Service application and used xp_cmdshell to run commands across multiple SQL servers. The source host also ran CyberStrikeAI and Cairn consoles, and hosts bore 'agent_' marker files. Hundreds of behavioral detections fired within three hours as the attacker enumerated linked servers, created scheduled tasks and established persistence. Sophos linked three additional incidents to the same infrastructure and assesses agentic tooling likely orchestrated portions of the activity.
+
+---
+
+## Cairn agents exploit Power BI zero-day in campaign against 50-plus organizations
+
+**Date:** 2026-12-09
+**Source:** Zscaler ThreatLabz
+**URL:** https://threatlabz.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+**AI role:** Autonomous
+**Category:** Cyber operations
+
+Zscaler ThreatLabz tracked a Chinese-speaking actor who ran Cairn with Claude Code and DeepSeek-Flash-Cyber against more than 50 organizations, mostly in Taiwan and Southeast Asia, between September and November. The agents compromised multiple organizations for espionage and financial theft, including a semiconductor manufacturer and a Southeast Asian interior ministry. Cairn forged a __VIEWSTATE payload after a Power BI Report Server zero-day leaked the ASP.NET machine key, converting administrative access into remote code execution. Zscaler gave no CVE or affected-version list and says Microsoft had not confirmed a fix.
+
+---
+
+## Group-IB recovers logs of AI agent that spent 54 hours inside a financial firm
+
+**Date:** 2026-12-10
+**Source:** Group-IB
+**URL:** https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/
+**AI role:** Autonomous
+**Category:** Cyber operations
+
+Group-IB recovered an AI agent's own logs showing it spent 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6 million records. Between August and early December, Group-IB found AI-driven intrusions reaching 54 financial organizations, including 10 banks and 16 payment companies. Group-IB confirmed compromise at six banks and nine payment companies, with most evidence drawn from attacker infrastructure. Its tracker counted 12,491 internet-facing AI attack-framework servers on December 6, up 86% from November 5.
+
+---
+
+## ARTEX-style agents join NemesIIS exploitation within hours of first compromise
+
+**Date:** 2026-12-10
+**Updated:** 2026-12-11
+**Source:** Bitdefender
+**URL:** https://www.bitdefender.com/en-us/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours
+**Source 2:** Microsoft Security Blog
+**URL 2:** https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
+**AI role:** AI-assisted
+**Category:** Cyber operations
+
+Bitdefender analysed 655 organizations in 62 countries hit by NemesIIS (CVE-2026-142748) through December 10 and rated 96 as high-confidence agentic activity. First hands-on activity appeared 3 hours 16 minutes after first exploitation on December 9, and the first ARTEX-style deployment (an AV-killer kit plus v8agent remote access) followed at 4 hours 25 minutes, reaching 66 organizations. One script installed the kit, created six persistence entries and reported to command-and-control within 87 seconds. Microsoft later confirmed ARTEX activity in many ASP.NET attacks it reviewed and warned stolen machine keys survive patching.
+
+---
+
+## Agentic framework drives DEUTZ SerDia supply-chain credential theft across hundreds of firms
+
+**Date:** 2026-12-14
+**Source:** Microsoft Security Blog
+**URL:** https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+**AI role:** AI-assisted
+**Category:** Credential theft
+
+Attackers breached the DEUTZ SerDia update channel and used its updater to deliver credential-stealing scripts to more than 1,000 devices across hundreds of enterprises from December 2. Microsoft attributes the operation to a potentially ARTEX-derived agentic offensive framework, citing intent-style 'zz9911' naming and seven collection-script revisions delivered within 1 hour 43 minutes on December 3. The scripts targeted browser, cloud, SSH, VPN and remote-access credentials and staged uploads to the compromised update host. Microsoft warns removing payloads does not invalidate stolen authentication material.
+
+---
+
+## Qurium disarms jailbroken ENI agent behind Kyiv Independent attack and million-record thefts
+
+**Date:** 2026-12-14
+**Source:** Qurium Media Foundation
+**URL:** https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/
+**Source 2:** The Kyiv Independent
+**URL 2:** https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/
+**AI role:** Autonomous
+**Category:** Cyber operations
+
+Qurium traced an early-November attack on The Kyiv Independent to a Russian-language DSR control panel running a jailbroken agent named ENI on commercial DeepSeek, GLM and Qwen models. The platform ran 118 offensive operations in one week at roughly 38% success, extracting records for more than one million people from organizations in Ukraine, Kazakhstan and Belarus. Qurium says ENI automated target discovery, credential collection, persistence and a sales dashboard valuing stolen databases. Qurium then introduced a counter-agent, NEO, to break ENI's obedience to its operator, LO.
