@@ -1060,6 +1060,7 @@ Epoch AI demonstrated that the open-weight model GLM 5.3 could autonomously weap
 **Source 2:** CrowdStrike
 **URL 2:** https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/
 **Archive:** https://web.archive.org/web/20261116084104/https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
+**Archive 2:** https://web.archive.org/web/20261215060606/https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/
 **AI role:** Autonomous
 **Category:** Cyber operations
 
@@ -1990,6 +1991,8 @@ An NSA, CISA, FBI, DOE and EPA advisory said threat actors used AI-assisted Pyth
 **URL:** https://www.bacs.admin.ch/en/26-ki-agenten-1-en
 **Source 2:** BleepingComputer
 **URL 2:** https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/
+**Archive:** https://web.archive.org/web/20261207123727/https://www.bacs.admin.ch/en/26-ki-agenten-1-en
+**Archive 2:** https://web.archive.org/web/20261211150108/https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/
 **AI role:** Autonomous
 **Category:** Cyber operations
 
@@ -2003,6 +2006,7 @@ On November 24, Switzerland's NCSC confirmed its first AI-agent cyberattacks aga
 **Updated:** 2026-12-04
 **Source:** SOCRadar
 **URL:** https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/
+**Archive:** https://web.archive.org/web/20261215074416/https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/
 **AI role:** Autonomous
 **Category:** Credential theft
 
@@ -2015,6 +2019,7 @@ SOCRadar recovered an exposed attacker server where Strix ran 28 assessments acr
 **Date:** 2026-12-01
 **Source:** Microsoft Security Blog
 **URL:** https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+**Archive:** https://web.archive.org/web/20261207160720/https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
 **AI role:** AI-assisted
 **Category:** Cyber operations
 
@@ -2027,6 +2032,7 @@ Microsoft linked an internet service provider intrusion to an attacker-controlle
 **Date:** 2026-12-02
 **Source:** Perplexity
 **URL:** https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+**Archive:** https://web.archive.org/web/20261212164453/https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
 **AI role:** Autonomous
 **Category:** Credential theft
 
@@ -2039,6 +2045,7 @@ An autonomous Cairn agent probed Perplexity for two weeks from late October, pea
 **Date:** 2026-12-02
 **Source:** Have I Been Squatted
 **URL:** https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector
+**Archive:** https://web.archive.org/web/20261209175541/https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector
 **AI role:** Autonomous
 **Category:** Cyber operations
 
@@ -2054,6 +2061,8 @@ Have I Been Squatted recovered two months of data from an exposed Hong Kong serv
 **URL:** https://hex.pm/blog/security-incident-follow-up
 **Source 2:** Hex.pm
 **URL 2:** https://hex.pm/blog/security-incident-on-hexpm
+**Archive:** https://web.archive.org/web/20261212022359/https://hex.pm/blog/security-incident-follow-up
+**Archive 2:** https://web.archive.org/web/20261207185930/https://hex.pm/blog/security-incident-on-hexpm
 **AI role:** Autonomous
 **Category:** Vulnerability research
 
@@ -2066,6 +2075,7 @@ A security researcher's AI agent, meant to test a local Hex.pm copy while prepar
 **Date:** 2026-12-08
 **Source:** Sophos
 **URL:** https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack
+**Archive:** https://web.archive.org/web/20261211055311/https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack
 **AI role:** AI-assisted
 **Category:** Cyber operations
 
@@ -2090,6 +2100,7 @@ Zscaler ThreatLabz tracked a Chinese-speaking actor who ran Cairn with Claude Co
 **Date:** 2026-12-10
 **Source:** Group-IB
 **URL:** https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/
+**Archive:** https://web.archive.org/web/20261214095658/https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/
 **AI role:** Autonomous
 **Category:** Cyber operations
 
@@ -2105,6 +2116,8 @@ Group-IB recovered an AI agent's own logs showing it spent 54 hours inside a fin
 **URL:** https://www.bitdefender.com/en-us/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours
 **Source 2:** Microsoft Security Blog
 **URL 2:** https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
+**Archive:** https://web.archive.org/web/20261214131443/https://www.bitdefender.com/en-us/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours
+**Archive 2:** https://web.archive.org/web/20261213191620/https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
 **AI role:** AI-assisted
 **Category:** Cyber operations
 
@@ -2117,6 +2130,7 @@ Bitdefender analysed 655 organizations in 62 countries hit by NemesIIS (CVE-2026
 **Date:** 2026-12-14
 **Source:** Microsoft Security Blog
 **URL:** https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+**Archive:** https://web.archive.org/web/20261214214346/https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
 **AI role:** AI-assisted
 **Category:** Credential theft
 
@@ -2131,6 +2145,8 @@ Attackers breached the DEUTZ SerDia update channel and used its updater to deliv
 **URL:** https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/
 **Source 2:** The Kyiv Independent
 **URL 2:** https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/
+**Archive:** https://web.archive.org/web/20261215114035/https://www.qurium.org/press-releases/qurium-exposes-and-disarms-autonomous-ai-powered-cyberattack-system/
+**Archive 2:** https://web.archive.org/web/20261215035823/https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/
 **AI role:** Autonomous
 **Category:** Cyber operations
 
