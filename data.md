@@ -2088,6 +2088,7 @@ Sophos traced a September 2026 intrusion at a US organization where an attacker 
 **Date:** 2026-12-09
 **Source:** Zscaler ThreatLabz
 **URL:** https://threatlabz.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+**Archive:** https://web.archive.org/web/20261215114033/https://threatlabz.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 **AI role:** Autonomous
 **Category:** Cyber operations
 
